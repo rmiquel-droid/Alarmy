@@ -16,11 +16,11 @@ MonoBehaviour:
   name: Alarmy
   author: Tazalvater
   description: Alarm Clock for KSP2 Redux
-  version: 0.1.0
-  versionCheck: 
-  minKsp2Version: '*'
+  version: 1.0.0
+  versionCheck: https://raw.githubusercontent.com/rmiquel-droid/Alarmy/main/AlarmyProject/Assets/Alarmy/swinfo.json
+  minKsp2Version: 0.2.9-26w47a
   maxKsp2Version: '*'
-  source: 
+  source: https://github.com/rmiquel-droid/Alarmy
   allGroup: {fileID: 11400000, guid: 03e908aadf31bc04681a62102aa17a50, type: 2}
   partsGroup: {fileID: 11400000, guid: 8cb7b3b325cb02e448ffcb047a77a7b6, type: 2}
   missionsGroup: {fileID: 11400000, guid: 42568fbedb443434db01825a02316e60, type: 2}
