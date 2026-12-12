@@ -2,9 +2,9 @@
 
 All notable changes to Alarmy are listed here. The format follows [Keep a Changelog](https://keepachangelog.com/), and versions follow [Semantic Versioning](https://semver.org/).
 
-## [0.1.0] - 2026-12-12
+## [1.0.0] - 2026-12-12
 
-First release.
+First release. Tested on Redux build 0.2.9-26w47a.
 
 ### Added
 - Alarm Clock window, opened from the flight app bar: a list of alarms with time remaining, filters for "Active alarms only" and "Active vessel only", the current date, and a section showing the selected alarm's vessel, crew and situation. The window can be moved and resized.
