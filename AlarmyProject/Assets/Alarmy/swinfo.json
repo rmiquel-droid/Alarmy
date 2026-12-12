@@ -1,0 +1,27 @@
+{
+  "spec": "2.0",
+  "mod_id": "Alarmy",
+  "name": "Alarmy",
+  "author": "Tazalvater",
+  "description": "Alarm Clock for KSP2 Redux",
+  "source": "",
+  "version": "0.1.0",
+  "version_check": "",
+  "addressable_script_label": "Alarmy_patches",
+  "addressable_prefab_patch_label": "Alarmy_prefab_patches",
+  "ksp2_version": {
+    "min": "*",
+    "max": "*"
+  },
+  "dependencies": [
+    {
+      "id": "SpaceWarp2",
+      "version": {
+        "min": "2.0.0",
+        "max": "*"
+      }
+    }
+  ],
+  "conflicts": [],
+  "main_assembly": "Alarmy.dll"
+}
