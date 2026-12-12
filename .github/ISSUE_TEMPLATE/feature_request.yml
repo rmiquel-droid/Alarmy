@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest something Alarmy could do
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Describe the idea and what problem it solves. If the KSP1 Alarm Clock or Kerbal Alarm Clock did it, say so.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example
+      description: A situation where you would use it.

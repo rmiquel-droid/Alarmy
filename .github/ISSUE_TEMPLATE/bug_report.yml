@@ -1,0 +1,55 @@
+name: Bug report
+description: Something in Alarmy does not work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. The more detail you give, the faster it can be fixed.
+  - type: input
+    id: alarmy-version
+    attributes:
+      label: Alarmy version
+      description: Shown in the Mods menu, or in `Mods/Alarmy/swinfo.json`.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: game-version
+    attributes:
+      label: KSP2 Redux build
+      description: The game version shown on the main menu.
+      placeholder: "0.2.9-26w47a"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you click or do, in order? Include the alarm type if it matters.
+      placeholder: |
+        1. Open the map
+        2. Hover the apoapsis marker and click the clock icon
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other mods installed
+      description: Other mods can clash with Alarmy. List the ones you have.
+  - type: textarea
+    id: log
+    attributes:
+      label: Game log
+      description: |
+        If something broke, attach `Player.log` by dragging the file into this box, or paste the lines mentioning Alarmy.
+        It is in `C:\Users\<you>\AppData\LocalLow\Intercept Games\Kerbal Space Program 2\Player.log`.
+        The log can contain your computer's user name. Remove it if you prefer.

@@ -10,6 +10,7 @@
 !/README.md
 !/LICENSE
 !/CHANGELOG.md
+!/.github/
 
 # 3. Of the Unity project, allow only the mod's own folder (Assets/Alarmy) and its folder .meta file.
 !/AlarmyProject/
